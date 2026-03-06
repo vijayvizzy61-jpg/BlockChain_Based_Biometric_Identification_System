@@ -1,0 +1,6 @@
+Flask==2.0.2
+flask-cors==3.0.10
+deepface==0.0.79
+opencv-python==4.5.5.64
+requests==2.26.0
+web3==5.28.0  # Add Web3.py for blockchain integration
